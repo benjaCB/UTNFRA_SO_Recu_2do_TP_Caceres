@@ -1,0 +1,3 @@
+Usuario: benja
+ID: uid=1000(benja) gid=1000(benja) groups=1000(benja),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),101(lxd)
+Hash: $6$YtZxpZe3E0Fp1jIF$D5qqPYILhE2K2/BFtMtMlPM9zxHVbKwE8aM.T7EJRjJK6a1aBgajwjRgnjWHXaAq.dmEbQAlC7F7sA5zXNgJ01

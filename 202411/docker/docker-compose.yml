@@ -1,0 +1,9 @@
+version: '3'
+
+services:
+  web:
+    image: benjautn/web2-caceres:latest
+    ports:
+      - "81:80"
+    volumes:
+      - ./web/file:/usr/share/nginx/html/file

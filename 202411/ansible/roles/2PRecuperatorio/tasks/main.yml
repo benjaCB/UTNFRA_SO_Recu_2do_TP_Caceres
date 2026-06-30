@@ -1,0 +1,24 @@
+---
+- name: Crear grupo profesores
+  group:
+    name: GProfesores
+    state: present
+
+- name: Crear grupo alumnos
+  group:
+    name: GAlumnos
+    state: present
+
+- name: Crear usuario profesor
+  user:
+    name: profesor
+    groups: GProfesores
+    append: yes
+    state: present
+
+- name: Crear usuario alumno
+  user:
+    name: alumno
+    groups: GAlumnos
+    append: yes
+    state: present

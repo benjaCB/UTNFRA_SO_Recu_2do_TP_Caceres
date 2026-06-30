@@ -1,0 +1,14 @@
+---
+- name: Cambiar propietario de /UTN/Alumno
+  file:
+    path: /UTN/Alumno
+    owner: alumno
+    group: GAlumnos
+    recurse: yes
+
+- name: Cambiar propietario de /UTN/Profesor
+  file:
+    path: /UTN/Profesor
+    owner: profesor
+    group: GProfesores
+    recurse: yes

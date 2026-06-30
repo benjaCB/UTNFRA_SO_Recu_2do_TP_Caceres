@@ -1,0 +1,43 @@
+2026-06-30 06:05:06,462 p=1775 u=benja n=ansible | - Role roles/Crea_Carpetas_Caceres was created successfully
+2026-06-30 06:05:08,078 p=1778 u=benja n=ansible | - Role roles/Cambia_Propiedad_Caceres was created successfully
+2026-06-30 06:05:09,374 p=1781 u=benja n=ansible | - Role roles/Sudoers_Caceres was created successfully
+2026-06-30 06:08:35,529 p=1795 u=benja n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2026-06-30 06:08:35,618 p=1795 u=benja n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2026-06-30 06:08:38,147 p=1795 u=benja n=ansible | PLAY [localhost] *******************************************************************************************************
+2026-06-30 06:08:38,285 p=1795 u=benja n=ansible | TASK [Gathering Facts] *************************************************************************************************
+2026-06-30 06:08:43,104 p=1795 u=benja n=ansible | fatal: [localhost]: FAILED! => {"ansible_facts": {}, "changed": false, "failed_modules": {"ansible.legacy.setup": {"failed": true, "module_stderr": "sudo: a password is required\n", "module_stdout": "", "msg": "MODULE FAILURE\nSee stdout/stderr for the exact error", "rc": 1}}, "msg": "The following modules failed to execute: ansible.legacy.setup\n"}
+2026-06-30 06:08:43,106 p=1795 u=benja n=ansible | PLAY RECAP *************************************************************************************************************
+2026-06-30 06:08:43,107 p=1795 u=benja n=ansible | localhost                  : ok=0    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-06-30 06:09:57,940 p=1824 u=benja n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2026-06-30 06:09:57,970 p=1824 u=benja n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2026-06-30 06:09:59,392 p=1824 u=benja n=ansible | PLAY [localhost] *******************************************************************************************************
+2026-06-30 06:09:59,533 p=1824 u=benja n=ansible | TASK [Gathering Facts] *************************************************************************************************
+2026-06-30 06:10:09,093 p=1824 u=benja n=ansible | ok: [localhost]
+2026-06-30 06:10:09,374 p=1824 u=benja n=ansible | TASK [2PRecuperatorio : Crear grupo profesores] ************************************************************************
+2026-06-30 06:10:11,442 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:11,470 p=1824 u=benja n=ansible | TASK [2PRecuperatorio : Crear grupo alumnos] ***************************************************************************
+2026-06-30 06:10:12,717 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:12,751 p=1824 u=benja n=ansible | TASK [2PRecuperatorio : Crear usuario profesor] ************************************************************************
+2026-06-30 06:10:15,823 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:15,885 p=1824 u=benja n=ansible | TASK [2PRecuperatorio : Crear usuario alumno] **************************************************************************
+2026-06-30 06:10:18,193 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:18,276 p=1824 u=benja n=ansible | TASK [Crea_Carpetas_Caceres : Crear carpeta UTN] ***********************************************************************
+2026-06-30 06:10:20,462 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:20,485 p=1824 u=benja n=ansible | TASK [Crea_Carpetas_Caceres : Crear carpeta Profesor] ******************************************************************
+2026-06-30 06:10:22,189 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:22,230 p=1824 u=benja n=ansible | TASK [Crea_Carpetas_Caceres : Crear carpeta Alumno] ********************************************************************
+2026-06-30 06:10:23,564 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:23,605 p=1824 u=benja n=ansible | TASK [Cambia_Propiedad_Caceres : Cambiar propietario de /UTN/Alumno] ***************************************************
+2026-06-30 06:10:24,885 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:24,924 p=1824 u=benja n=ansible | TASK [Cambia_Propiedad_Caceres : Cambiar propietario de /UTN/Profesor] *************************************************
+2026-06-30 06:10:26,176 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:26,254 p=1824 u=benja n=ansible | TASK [Sudoers_Caceres : Permitir sudo sin clave a GProfesores] *********************************************************
+2026-06-30 06:10:30,074 p=1824 u=benja n=ansible | changed: [localhost]
+2026-06-30 06:10:30,255 p=1824 u=benja n=ansible | PLAY RECAP *************************************************************************************************************
+2026-06-30 06:10:30,256 p=1824 u=benja n=ansible | localhost                  : ok=11   changed=10   unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
